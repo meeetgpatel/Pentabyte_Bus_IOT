@@ -1,6 +1,3 @@
-<img width="2688" height="1512" alt="2D69FC09-84DA-4527-9FFB-4A2F5BAD26D1_1_201_a" src="https://github.com/user-attachments/assets/7f28bd48-23fa-4ec4-b0d3-4ff1a973b801" />
-<img width="2688" height="1512" alt="09A4D137-A8A8-47CE-954A-87F7AFCD7D79_1_201_a" src="https://github.com/user-attachments/assets/de64578f-1883-4d31-b144-fef07aed0ae7" />
-<img width="2688" height="1512" alt="D06A6287-5642-4936-9CB9-07208787AD30_1_201_a" src="https://github.com/user-attachments/assets/7c13baef-f7ca-4e84-b62e-57e6e6c77d78" />
 <div align="center">
 
 # 🚌 Pentabyte Bus
@@ -19,7 +16,7 @@
 
 <br/>
 
-<img src="images/showcase_banner.png" alt="Pentabyte Bus Showcase Banner" width="100%" />
+<img src="showcase_banner.png" alt="Pentabyte Bus Showcase Banner" width="100%" />
 
 </div>
 
