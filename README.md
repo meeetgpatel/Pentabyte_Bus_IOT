@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="" alt="Pentabyte Bus Showcase Banner" width="100%" />
+<img src="showcase_banner.png" alt="Pentabyte Bus Showcase Banner" width="100%" />
 
 </div>
 
@@ -26,7 +26,7 @@
 
 | Physical Dual-MCU Prototype | Super Admin Fleet Command & CIA Audit Log |
 | :---: | :---: |
-| <img src="images/prototype_rig.png" alt="Physical Dual-MCU Prototype" width="100%" /> | <img src="images/superadmin_dashboard.png" alt="Super Admin Fleet Command Dashboard" width="100%" /> |
+| <img src="prototype_rig.png" alt="Physical Dual-MCU Prototype" width="100%" /> | <img src="superadmin_dashboard.png" alt="Super Admin Fleet Command Dashboard" width="100%" /> |
 
 ---
 
