@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="showcase_banner.png" alt="Pentabyte Bus Showcase Banner" width="100%" />
+<img src="" alt="Pentabyte Bus Showcase Banner" width="100%" />
 
 </div>
 
